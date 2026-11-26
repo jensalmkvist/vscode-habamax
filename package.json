@@ -1,0 +1,50 @@
+{
+  "name": "habamax-theme",
+  "displayName": "Habamax",
+  "description": "A port of Vim's habamax color scheme for VS Code.",
+  "version": "0.1.0",
+  "publisher": "jensalmkvist",
+  "license": "MIT",
+  "engines": {
+    "vscode": "^1.75.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "keywords": [
+    "habamax",
+    "vim",
+    "neovim",
+    "dark",
+    "theme",
+    "color-theme"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/jensalmkvist/vscode-habamax.git"
+  },
+  "bugs": {
+    "url": "https://github.com/jensalmkvist/vscode-habamax/issues"
+  },
+  "homepage": "https://github.com/jensalmkvist/vscode-habamax#readme",
+  "galleryBanner": {
+    "color": "#1c1c1c",
+    "theme": "dark"
+  },
+  "contributes": {
+    "themes": [
+      {
+        "label": "Habamax",
+        "uiTheme": "vs-dark",
+        "path": "./themes/habamax-color-theme.json"
+      }
+    ]
+  },
+  "scripts": {
+    "package": "vsce package",
+    "publish": "vsce publish"
+  },
+  "devDependencies": {
+    "@vscode/vsce": "^3.2.0"
+  }
+}
