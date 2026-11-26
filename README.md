@@ -29,7 +29,7 @@ npm run package
 1. Bump `version` in `package.json` and add an entry to `CHANGELOG.md`.
 2. Tag and push: `git tag v0.1.0 && git push --tags`.
 
-The `Publish` workflow then publishes to the Marketplace using the `VSCE_PAT` repository secret.
+The `Publish` workflow then publishes to the Marketplace via Trusted Publishing (OIDC) — no token or secret needed. The publisher's Trusted Publishing policy must point at this repo and `.github/workflows/publish.yml`.
 
 ## Credits
 
