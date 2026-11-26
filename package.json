@@ -1,8 +1,8 @@
 {
   "name": "habamax-theme",
-  "displayName": "Habamax",
+  "displayName": "Habamax Theme",
   "description": "A port of Vim's habamax color scheme for VS Code.",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "publisher": "jensalmkvist",
   "license": "Vim",
   "engines": {
