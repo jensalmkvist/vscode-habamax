@@ -4,7 +4,7 @@
   "description": "A port of Vim's habamax color scheme for VS Code.",
   "version": "0.1.0",
   "publisher": "jensalmkvist",
-  "license": "MIT",
+  "license": "Vim",
   "engines": {
     "vscode": "^1.75.0"
   },

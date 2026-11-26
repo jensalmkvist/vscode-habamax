@@ -35,6 +35,10 @@ The `Publish` workflow then publishes to the Marketplace using the `VSCE_PAT` re
 
 Original habamax color scheme by Maxim Kim.
 
+## Contact
+
+Issues and questions: https://github.com/jensalmkvist/vscode-habamax/issues
+
 ## License
 
-[MIT](LICENSE)
+This is a modified version of habamax, ported from a Vim colorscheme to a VS Code theme. It is distributed under the [Vim license](LICENSE), the same license as the original.
